@@ -1,0 +1,14 @@
+theme: light
+language: vi
+font_size: 10
+data_dir: storage
+device: cpu
+sprint_root: ../AI_COACH_Main
+badminton_root: ../Badminton_3D
+sprint_onnx: ""
+sprint_yolo: ""
+sprint_phase_registry: ""
+badminton_model: ""
+auto_pause: true
+play_speed: 1.0
+export_format: PDF

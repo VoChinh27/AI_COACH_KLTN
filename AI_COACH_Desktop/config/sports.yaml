@@ -1,0 +1,20 @@
+athletics:
+  name: Điền kinh
+  en: Athletics
+  exercises:
+    sprint_start:
+      name: Chạy xuất phát thấp
+      en: Sprint start
+      guide: Quay ngang, thấy toàn thân và hai chân. Ưu tiên ít nhất 60 FPS, đặt máy cố định và giữ trọn pha bộc phát trong khung.
+badminton:
+  name: Cầu lông
+  en: Badminton
+  exercises:
+    ready:
+      name: Tư thế sẵn sàng
+      en: Ready stance
+      guide: Đặt máy cố định, thấy toàn thân và hai bàn chân. Giữ tư thế sẵn sàng đủ lâu, tránh người khác che khuất.
+    serve:
+      name: Phát cầu trái tay
+      en: Backhand serve
+      guide: Quay từ phía tay cầm vợt, thấy toàn thân. Giữ khoảng nghỉ giữa các lần phát để engine tách từng lần.

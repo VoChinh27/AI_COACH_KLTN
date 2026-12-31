@@ -1,0 +1,11 @@
+.venv/
+.deps/
+__pycache__/
+.pytest_cache/
+.qa/
+storage/
+build/
+dist/
+build-v1.1/
+dist-v1.1/
+desktop.local.yaml

@@ -1,0 +1,8 @@
+-r requirements.txt
+joblib>=1.4,<2
+scikit-learn==1.7.2
+lightgbm>=4.5,<5
+onnxruntime>=1.18,<2
+ultralytics>=8.3,<9
+lap>=0.5.12,<1
+

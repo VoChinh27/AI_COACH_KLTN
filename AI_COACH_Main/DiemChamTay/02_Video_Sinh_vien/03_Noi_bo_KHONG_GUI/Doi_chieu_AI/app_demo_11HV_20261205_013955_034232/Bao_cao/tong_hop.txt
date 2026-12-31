@@ -1,0 +1,903 @@
+﻿
+===== V001 | TRAINE011.MOV | left =====
+[tracker] ByteTracker mất track_id=1 liên tiếp 5 frame. Pose có thể nhảy sang người khác nếu heuristic chọn sai.
+[RTMPoseONNXModel] YOLO đã chuyển sang cuda:0
+======================================================================
+KẾT QUẢ CHẤM XUẤT PHÁT THẤP - ĐẠP LAO
+======================================================================
+Điểm tổng: 77/100  (độ tin cậy: medium, 3/4 phase)
+Nguồn phases: auto_reviewed:C:\Users\FPTSHOP\Desktop\KLTN_AI_COACH\reports\app_demo_11HV_20261205_013955_034232\V001.phases.json
+Cần duyệt: False
+
+[vao_cho] Điểm vào chỗ: 82/100 (PRIMARY fail: 1, SECONDARY fail: 0)
+[static] Điểm tư thế tĩnh: 57/100 (PRIMARY fail: 2, SECONDARY fail: 0)
+[sprint_start] Điểm bộc phát xuất phát: 98/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+[drive_phase] Điểm chạy lao: 99/100 (PRIMARY fail: 0, SECONDARY fail: 0)  [chỉ tham khảo — không tính vào điểm tổng]
+
+Cảnh báo chất lượng dữ liệu: low_fps, insufficient_data, wrist_low_confidence, knee_back_low_confidence, rear_ankle_low_confidence
+
+============================================================
+[vao_cho]
+Điểm vào chỗ: 82/100 (PRIMARY fail: 1, SECONDARY fail: 0)
+
+Phân loại lỗi:
+  - Lỗi đo lường (pose/camera): 1
+
+── PRIMARY (ưu tiên sửa) ──
+✗ [Lỗi đo lường (pose/camera)/high] Góc gối chân sau: Đo được 78.9°, cao hơn mức tham chiếu (50.0°) khoảng 28.9°. Gối chân sau mở quá (>65°); hạ gối sau xuống gần mặt đất hơn.
+
+✓ 5 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+  - insufficient_data
+  - wrist_low_confidence
+  - knee_back_low_confidence
+  - rear_ankle_low_confidence
+
+(Chưa có khoảng chuẩn cho: Góc thân - đùi trước)
+============================================================
+[static]
+Điểm tư thế tĩnh: 57/100 (PRIMARY fail: 2, SECONDARY fail: 0)
+
+Phân loại lỗi:
+  - Lỗi đo lường (pose/camera): 2
+
+── PRIMARY (ưu tiên sửa) ──
+✗ [Lỗi đo lường (pose/camera)/high] Góc gối chân sau: Đo được 172.5°, cao hơn mức tham chiếu (120.0°) khoảng 52.5°. Góc gối sau duỗi quá (>130°); kiểm tra khoảng cách chân sau.
+✗ [Lỗi đo lường (pose/camera)/high] Độ cao hông so với vai: Đo được 0.2ratio, thấp hơn mức tham chiếu (0.4ratio) khoảng 0.2ratio. Hông chưa cao hơn vai đủ (chuẩn khoảng 13–20cm); nâng hông lên.
+
+✓ 3 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+  - insufficient_data
+  - wrist_low_confidence
+  - knee_back_low_confidence
+  - rear_ankle_low_confidence
+
+(Chưa có khoảng chuẩn cho: Vai nhô về trước, Góc thân - đùi trước)
+============================================================
+[sprint_start]
+Điểm bộc phát xuất phát: 98/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+
+Phân loại lỗi:
+
+✓ 3 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+  - insufficient_data
+  - wrist_low_confidence
+  - knee_back_low_confidence
+  - rear_ankle_low_confidence
+
+(Chưa có khoảng chuẩn cho: Chân trước duỗi gần hoàn toàn, Chân sau rời bàn đạp trước, Tay đánh đối diện chân sau, Thời điểm bước chân đầu)
+============================================================
+[drive_phase]
+Điểm chạy lao: 99/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+
+Phân loại lỗi:
+
+✓ 4 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+  - insufficient_data
+  - wrist_low_confidence
+  - knee_back_low_confidence
+  - rear_ankle_low_confidence
+
+[app_demo] Đã ghi JSON report tại: C:\Users\FPTSHOP\Desktop\KLTN_AI_COACH\reports\app_demo_11HV_20261205_013955_034232\V001.json
+
+===== V002 | TRAINE02.MOV | left =====
+[RTMPoseONNXModel] YOLO đã chuyển sang cuda:0
+======================================================================
+KẾT QUẢ CHẤM XUẤT PHÁT THẤP - ĐẠP LAO
+======================================================================
+Điểm tổng: 60/100  (độ tin cậy: medium, 3/4 phase)
+Nguồn phases: auto_reviewed:C:\Users\FPTSHOP\Desktop\KLTN_AI_COACH\reports\app_demo_11HV_20261205_013955_034232\V002.phases.json
+Cần duyệt: False
+
+[vao_cho] Điểm vào chỗ: 40/100 (PRIMARY fail: 2, SECONDARY fail: 1)
+[static] Điểm tư thế tĩnh: 45/100 (PRIMARY fail: 2, SECONDARY fail: 0)
+[sprint_start] Điểm bộc phát xuất phát: 100/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+[drive_phase] Điểm chạy lao: 100/100 (PRIMARY fail: 0, SECONDARY fail: 0)  [chỉ tham khảo — không tính vào điểm tổng]
+
+Cảnh báo chất lượng dữ liệu: low_fps, insufficient_data, knee_back_low_confidence, rear_ankle_low_confidence
+
+============================================================
+[vao_cho]
+Điểm vào chỗ: 40/100 (PRIMARY fail: 2, SECONDARY fail: 1)
+
+Phân loại lỗi:
+  - Lỗi đo lường (pose/camera): 3
+
+── PRIMARY (ưu tiên sửa) ──
+✗ [Lỗi đo lường (pose/camera)/high] Góc gối chân sau: Đo được 160.6°, cao hơn mức tham chiếu (50.0°) khoảng 110.6°. Gối chân sau mở quá (>65°); hạ gối sau xuống gần mặt đất hơn.
+✗ [Lỗi đo lường (pose/camera)/high] Góc gối chân trước: Đo được 133.4°, cao hơn mức tham chiếu (47.5°) khoảng 85.9°. Gối chân trước mở quá (>55°); hạ thấp trọng tâm, gập gối sâu hơn.
+
+── SECONDARY ──
+✗ [Lỗi đo lường (pose/camera)/high] Độ rộng hai tay / vai: Đo được 0.3ratio, thấp hơn mức tham chiếu (0.8ratio) khoảng 0.5ratio. Hai tay chống hẹp hơn vai; nới rộng hai tay về ngang vai.
+
+✓ 3 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+  - insufficient_data
+  - knee_back_low_confidence
+  - rear_ankle_low_confidence
+
+(Chưa có khoảng chuẩn cho: Góc thân - đùi trước)
+============================================================
+[static]
+Điểm tư thế tĩnh: 45/100 (PRIMARY fail: 2, SECONDARY fail: 0)
+
+Phân loại lỗi:
+  - Lỗi đo lường (pose/camera): 2
+
+── PRIMARY (ưu tiên sửa) ──
+✗ [Lỗi đo lường (pose/camera)/high] Độ cao hông so với vai: Đo được 0.0ratio, thấp hơn mức tham chiếu (0.4ratio) khoảng 0.4ratio. Hông chưa cao hơn vai đủ (chuẩn khoảng 13–20cm); nâng hông lên.
+✗ [Lỗi đo lường (pose/camera)/high] Góc gối chân sau: Đo được 146.5°, cao hơn mức tham chiếu (120.0°) khoảng 26.5°. Góc gối sau duỗi quá (>130°); kiểm tra khoảng cách chân sau.
+
+✓ 3 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+  - insufficient_data
+  - knee_back_low_confidence
+  - rear_ankle_low_confidence
+
+(Chưa có khoảng chuẩn cho: Vai nhô về trước, Góc thân - đùi trước)
+============================================================
+[sprint_start]
+Điểm bộc phát xuất phát: 100/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+
+Phân loại lỗi:
+
+✓ 3 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+  - insufficient_data
+  - knee_back_low_confidence
+  - rear_ankle_low_confidence
+
+(Chưa có khoảng chuẩn cho: Chân trước duỗi gần hoàn toàn, Chân sau rời bàn đạp trước, Tay đánh đối diện chân sau, Thời điểm bước chân đầu)
+============================================================
+[drive_phase]
+Điểm chạy lao: 100/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+
+Phân loại lỗi:
+
+✓ 4 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+  - insufficient_data
+  - knee_back_low_confidence
+  - rear_ankle_low_confidence
+
+[app_demo] Đã ghi JSON report tại: C:\Users\FPTSHOP\Desktop\KLTN_AI_COACH\reports\app_demo_11HV_20261205_013955_034232\V002.json
+
+===== V003 | TRAINE06.MOV | right =====
+[RTMPoseONNXModel] YOLO đã chuyển sang cuda:0
+======================================================================
+KẾT QUẢ CHẤM XUẤT PHÁT THẤP - ĐẠP LAO
+======================================================================
+Điểm tổng: 94/100  (độ tin cậy: medium, 3/4 phase)
+Nguồn phases: auto_reviewed:C:\Users\FPTSHOP\Desktop\KLTN_AI_COACH\reports\app_demo_11HV_20261205_013955_034232\V003.phases.json
+Cần duyệt: False
+
+[vao_cho] Điểm vào chỗ: 90/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+[static] Điểm tư thế tĩnh: 91/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+[sprint_start] Điểm bộc phát xuất phát: 100/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+[drive_phase] Điểm chạy lao: 100/100 (PRIMARY fail: 0, SECONDARY fail: 0)  [chỉ tham khảo — không tính vào điểm tổng]
+
+Cảnh báo chất lượng dữ liệu: low_fps, insufficient_data
+
+============================================================
+[vao_cho]
+Điểm vào chỗ: 90/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+
+Phân loại lỗi:
+
+✓ 6 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+  - insufficient_data
+
+(Chưa có khoảng chuẩn cho: Góc thân - đùi trước)
+============================================================
+[static]
+Điểm tư thế tĩnh: 91/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+
+Phân loại lỗi:
+
+✓ 5 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+  - insufficient_data
+
+(Chưa có khoảng chuẩn cho: Vai nhô về trước, Góc thân - đùi trước)
+============================================================
+[sprint_start]
+Điểm bộc phát xuất phát: 100/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+
+Phân loại lỗi:
+
+✓ 3 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+  - insufficient_data
+
+(Chưa có khoảng chuẩn cho: Chân trước duỗi gần hoàn toàn, Chân sau rời bàn đạp trước, Tay đánh đối diện chân sau, Thời điểm bước chân đầu)
+============================================================
+[drive_phase]
+Điểm chạy lao: 100/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+
+Phân loại lỗi:
+  - Thiếu dữ liệu để chấm: 1
+
+── SECONDARY ──
+⚠ [Thiếu dữ liệu để chấm/high] Xu hướng tần số bước: Không đủ dữ liệu để chấm chỉ số này.
+
+✓ 3 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+  - insufficient_data
+
+[app_demo] Đã ghi JSON report tại: C:\Users\FPTSHOP\Desktop\KLTN_AI_COACH\reports\app_demo_11HV_20261205_013955_034232\V003.json
+
+===== V004 | TRAINE04.MOV | right =====
+[tracker] ByteTracker mất track_id=1 liên tiếp 5 frame. Pose có thể nhảy sang người khác nếu heuristic chọn sai.
+[tracker] ByteTracker mất track_id=5 liên tiếp 5 frame. Pose có thể nhảy sang người khác nếu heuristic chọn sai.
+[RTMPoseONNXModel] YOLO đã chuyển sang cuda:0
+======================================================================
+KẾT QUẢ CHẤM XUẤT PHÁT THẤP - ĐẠP LAO
+======================================================================
+Điểm tổng: 61/100  (độ tin cậy: medium, 3/4 phase)
+Nguồn phases: auto_reviewed:C:\Users\FPTSHOP\Desktop\KLTN_AI_COACH\reports\app_demo_11HV_20261205_013955_034232\V004.phases.json
+Cần duyệt: False
+
+[vao_cho] Điểm vào chỗ: 67/100 (PRIMARY fail: 1, SECONDARY fail: 0)
+[static] Điểm tư thế tĩnh: 29/100 (PRIMARY fail: 3, SECONDARY fail: 0)
+[sprint_start] Điểm bộc phát xuất phát: 100/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+[drive_phase] Điểm chạy lao: 100/100 (PRIMARY fail: 0, SECONDARY fail: 0)  [chỉ tham khảo — không tính vào điểm tổng]
+
+Cảnh báo chất lượng dữ liệu: low_fps, insufficient_data
+
+============================================================
+[vao_cho]
+Điểm vào chỗ: 67/100 (PRIMARY fail: 1, SECONDARY fail: 0)
+
+Phân loại lỗi:
+  - Lỗi đo lường (pose/camera): 1
+  - Thiếu dữ liệu để chấm: 2
+
+── PRIMARY (ưu tiên sửa) ──
+✗ [Lỗi đo lường (pose/camera)/high] Góc gối chân sau: Đo được 147.6°, cao hơn mức tham chiếu (50.0°) khoảng 97.6°. Gối chân sau mở quá (>65°); hạ gối sau xuống gần mặt đất hơn.
+
+── SECONDARY ──
+⚠ [Thiếu dữ liệu để chấm/high] Độ rộng hai tay / vai: Không đủ dữ liệu để chấm chỉ số này.
+⚠ [Thiếu dữ liệu để chấm/high] Góc khuỷu tay phải: Không đủ dữ liệu để chấm chỉ số này.
+
+✓ 3 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+  - insufficient_data
+
+(Chưa có khoảng chuẩn cho: Góc thân - đùi trước)
+============================================================
+[static]
+Điểm tư thế tĩnh: 29/100 (PRIMARY fail: 3, SECONDARY fail: 0)
+
+Phân loại lỗi:
+  - Lỗi đo lường (pose/camera): 3
+  - Thiếu dữ liệu để chấm: 1
+
+── PRIMARY (ưu tiên sửa) ──
+✗ [Lỗi đo lường (pose/camera)/high] Độ cao hông so với vai: Đo được -0.2ratio, thấp hơn mức tham chiếu (0.4ratio) khoảng 0.6ratio. Hông chưa cao hơn vai đủ (chuẩn khoảng 13–20cm); nâng hông lên.
+✗ [Lỗi đo lường (pose/camera)/high] Góc gối chân sau: Đo được 160.2°, cao hơn mức tham chiếu (120.0°) khoảng 40.2°. Góc gối sau duỗi quá (>130°); kiểm tra khoảng cách chân sau.
+✗ [Lỗi đo lường (pose/camera)/high] Góc gối chân trước: Đo được 99.3°, thấp hơn mức tham chiếu (117.5°) khoảng 18.2°. Góc gối trước gập quá sâu (<110°); nâng hông/thân lên nhẹ.
+
+── SECONDARY ──
+⚠ [Thiếu dữ liệu để chấm/high] Góc khuỷu tay phải: Không đủ dữ liệu để chấm chỉ số này.
+
+✓ 1 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+  - insufficient_data
+
+(Chưa có khoảng chuẩn cho: Vai nhô về trước, Góc thân - đùi trước)
+============================================================
+[sprint_start]
+Điểm bộc phát xuất phát: 100/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+
+Phân loại lỗi:
+
+✓ 3 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+  - insufficient_data
+
+(Chưa có khoảng chuẩn cho: Chân trước duỗi gần hoàn toàn, Chân sau rời bàn đạp trước, Tay đánh đối diện chân sau, Thời điểm bước chân đầu)
+============================================================
+[drive_phase]
+Điểm chạy lao: 100/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+
+Phân loại lỗi:
+  - Thiếu dữ liệu để chấm: 3
+
+── SECONDARY ──
+⚠ [Thiếu dữ liệu để chấm/high] Xu hướng độ dài bước: Không đủ dữ liệu để chấm chỉ số này.
+⚠ [Thiếu dữ liệu để chấm/high] Xu hướng tần số bước: Không đủ dữ liệu để chấm chỉ số này.
+⚠ [Thiếu dữ liệu để chấm/high] Độ hội tụ vị trí tiếp đất: Không đủ dữ liệu để chấm chỉ số này.
+
+✓ 1 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+  - insufficient_data
+
+[app_demo] Đã ghi JSON report tại: C:\Users\FPTSHOP\Desktop\KLTN_AI_COACH\reports\app_demo_11HV_20261205_013955_034232\V004.json
+
+===== V005 | TRAINE08.MOV | right =====
+[tracker] ByteTracker mất track_id=1 liên tiếp 5 frame. Pose có thể nhảy sang người khác nếu heuristic chọn sai.
+[RTMPoseONNXModel] YOLO đã chuyển sang cuda:0
+======================================================================
+KẾT QUẢ CHẤM XUẤT PHÁT THẤP - ĐẠP LAO
+======================================================================
+Điểm tổng: 97/100  (độ tin cậy: medium, 3/4 phase)
+Nguồn phases: auto_reviewed:C:\Users\FPTSHOP\Desktop\KLTN_AI_COACH\reports\app_demo_11HV_20261205_013955_034232\V005.phases.json
+Cần duyệt: False
+
+[vao_cho] Điểm vào chỗ: 93/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+[static] Điểm tư thế tĩnh: 98/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+[sprint_start] Điểm bộc phát xuất phát: 99/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+[drive_phase] Điểm chạy lao: 100/100 (PRIMARY fail: 0, SECONDARY fail: 0)  [chỉ tham khảo — không tính vào điểm tổng]
+
+Cảnh báo chất lượng dữ liệu: low_fps, insufficient_data
+
+============================================================
+[vao_cho]
+Điểm vào chỗ: 93/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+
+Phân loại lỗi:
+  - Thiếu dữ liệu để chấm: 1
+
+── SECONDARY ──
+⚠ [Thiếu dữ liệu để chấm/high] Góc khuỷu tay phải: Không đủ dữ liệu để chấm chỉ số này.
+
+✓ 5 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+  - insufficient_data
+
+(Chưa có khoảng chuẩn cho: Góc thân - đùi trước)
+============================================================
+[static]
+Điểm tư thế tĩnh: 98/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+
+Phân loại lỗi:
+
+✓ 5 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+  - insufficient_data
+
+(Chưa có khoảng chuẩn cho: Vai nhô về trước, Góc thân - đùi trước)
+============================================================
+[sprint_start]
+Điểm bộc phát xuất phát: 99/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+
+Phân loại lỗi:
+
+✓ 3 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+  - insufficient_data
+
+(Chưa có khoảng chuẩn cho: Chân trước duỗi gần hoàn toàn, Chân sau rời bàn đạp trước, Tay đánh đối diện chân sau, Thời điểm bước chân đầu)
+============================================================
+[drive_phase]
+Điểm chạy lao: 100/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+
+Phân loại lỗi:
+  - Thiếu dữ liệu để chấm: 3
+
+── SECONDARY ──
+⚠ [Thiếu dữ liệu để chấm/high] Xu hướng độ dài bước: Không đủ dữ liệu để chấm chỉ số này.
+⚠ [Thiếu dữ liệu để chấm/high] Xu hướng tần số bước: Không đủ dữ liệu để chấm chỉ số này.
+⚠ [Thiếu dữ liệu để chấm/high] Độ hội tụ vị trí tiếp đất: Không đủ dữ liệu để chấm chỉ số này.
+
+✓ 1 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+  - insufficient_data
+
+[app_demo] Đã ghi JSON report tại: C:\Users\FPTSHOP\Desktop\KLTN_AI_COACH\reports\app_demo_11HV_20261205_013955_034232\V005.json
+
+===== V006 | TRAINE05.MOV | left =====
+[RTMPoseONNXModel] YOLO đã chuyển sang cuda:0
+======================================================================
+KẾT QUẢ CHẤM XUẤT PHÁT THẤP - ĐẠP LAO
+======================================================================
+Điểm tổng: 78/100  (độ tin cậy: low, 2/4 phase)
+Nguồn phases: auto_reviewed:C:\Users\FPTSHOP\Desktop\KLTN_AI_COACH\reports\app_demo_11HV_20261205_013955_034232\V006.phases.json
+Cần duyệt: False
+
+[vao_cho] Bỏ qua — Không đo được chỉ số PRIMARY: knee_front_angle, knee_back_angle; phase không được chấm (is_scored=False).
+[static] Điểm tư thế tĩnh: 62/100 (PRIMARY fail: 2, SECONDARY fail: 0)
+[sprint_start] Điểm bộc phát xuất phát: 100/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+[drive_phase] Điểm chạy lao: 100/100 (PRIMARY fail: 0, SECONDARY fail: 0)  [chỉ tham khảo — không tính vào điểm tổng]
+
+Cảnh báo chất lượng dữ liệu: low_fps, knee_back_low_confidence
+
+============================================================
+[static]
+Điểm tư thế tĩnh: 62/100 (PRIMARY fail: 2, SECONDARY fail: 0)
+
+Phân loại lỗi:
+  - Lỗi đo lường (pose/camera): 2
+
+── PRIMARY (ưu tiên sửa) ──
+✗ [Lỗi đo lường (pose/camera)/high] Góc gối chân sau: Đo được 153.5°, cao hơn mức tham chiếu (120.0°) khoảng 33.5°. Góc gối sau duỗi quá (>130°); kiểm tra khoảng cách chân sau.
+✗ [Lỗi đo lường (pose/camera)/low] Góc gối chân trước: Đo được 98.4°, thấp hơn mức tham chiếu (117.5°) khoảng 19.1°. Góc gối trước gập quá sâu (<110°); nâng hông/thân lên nhẹ.
+
+✓ 3 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+  - knee_back_low_confidence
+
+(Chưa có khoảng chuẩn cho: Vai nhô về trước, Góc thân - đùi trước)
+============================================================
+[sprint_start]
+Điểm bộc phát xuất phát: 100/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+
+Phân loại lỗi:
+
+✓ 3 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+  - knee_back_low_confidence
+
+(Chưa có khoảng chuẩn cho: Chân trước duỗi gần hoàn toàn, Chân sau rời bàn đạp trước, Tay đánh đối diện chân sau, Thời điểm bước chân đầu)
+============================================================
+[drive_phase]
+Điểm chạy lao: 100/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+
+Phân loại lỗi:
+
+✓ 4 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+  - knee_back_low_confidence
+
+[app_demo] Đã ghi JSON report tại: C:\Users\FPTSHOP\Desktop\KLTN_AI_COACH\reports\app_demo_11HV_20261205_013955_034232\V006.json
+
+===== V007 | TRAINE07.MOV | right =====
+[RTMPoseONNXModel] YOLO đã chuyển sang cuda:0
+======================================================================
+KẾT QUẢ CHẤM XUẤT PHÁT THẤP - ĐẠP LAO
+======================================================================
+Điểm tổng: 93/100  (độ tin cậy: medium, 3/4 phase)
+Nguồn phases: auto_reviewed:C:\Users\FPTSHOP\Desktop\KLTN_AI_COACH\reports\app_demo_11HV_20261205_013955_034232\V007.phases.json
+Cần duyệt: False
+
+[vao_cho] Điểm vào chỗ: 77/100 (PRIMARY fail: 1, SECONDARY fail: 0)
+[static] Điểm tư thế tĩnh: 100/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+[sprint_start] Điểm bộc phát xuất phát: 100/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+[drive_phase] Điểm chạy lao: 100/100 (PRIMARY fail: 0, SECONDARY fail: 0)  [chỉ tham khảo — không tính vào điểm tổng]
+
+Cảnh báo chất lượng dữ liệu: low_fps, insufficient_data
+
+============================================================
+[vao_cho]
+Điểm vào chỗ: 77/100 (PRIMARY fail: 1, SECONDARY fail: 0)
+
+Phân loại lỗi:
+  - Lỗi đo lường (pose/camera): 1
+
+── PRIMARY (ưu tiên sửa) ──
+✗ [Lỗi đo lường (pose/camera)/high] Góc gối chân sau: Đo được 83.8°, cao hơn mức tham chiếu (50.0°) khoảng 33.8°. Gối chân sau mở quá (>65°); hạ gối sau xuống gần mặt đất hơn.
+
+✓ 5 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+  - insufficient_data
+
+(Chưa có khoảng chuẩn cho: Góc thân - đùi trước)
+============================================================
+[static]
+Điểm tư thế tĩnh: 100/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+
+Phân loại lỗi:
+
+✓ 5 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+  - insufficient_data
+
+(Chưa có khoảng chuẩn cho: Vai nhô về trước, Góc thân - đùi trước)
+============================================================
+[sprint_start]
+Điểm bộc phát xuất phát: 100/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+
+Phân loại lỗi:
+
+✓ 3 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+  - insufficient_data
+
+(Chưa có khoảng chuẩn cho: Chân trước duỗi gần hoàn toàn, Chân sau rời bàn đạp trước, Tay đánh đối diện chân sau, Thời điểm bước chân đầu)
+============================================================
+[drive_phase]
+Điểm chạy lao: 100/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+
+Phân loại lỗi:
+  - Thiếu dữ liệu để chấm: 1
+
+── SECONDARY ──
+⚠ [Thiếu dữ liệu để chấm/high] Xu hướng tần số bước: Không đủ dữ liệu để chấm chỉ số này.
+
+✓ 3 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+  - insufficient_data
+
+[app_demo] Đã ghi JSON report tại: C:\Users\FPTSHOP\Desktop\KLTN_AI_COACH\reports\app_demo_11HV_20261205_013955_034232\V007.json
+
+===== V008 | TRAINE03.MOV | left =====
+[RTMPoseONNXModel] YOLO đã chuyển sang cuda:0
+======================================================================
+KẾT QUẢ CHẤM XUẤT PHÁT THẤP - ĐẠP LAO
+======================================================================
+Điểm tổng: 66/100  (độ tin cậy: medium, 3/4 phase)
+Nguồn phases: auto_reviewed:C:\Users\FPTSHOP\Desktop\KLTN_AI_COACH\reports\app_demo_11HV_20261205_013955_034232\V008.phases.json
+Cần duyệt: False
+
+[vao_cho] Điểm vào chỗ: 67/100 (PRIMARY fail: 1, SECONDARY fail: 0)
+[static] Điểm tư thế tĩnh: 41/100 (PRIMARY fail: 2, SECONDARY fail: 0)
+[sprint_start] Điểm bộc phát xuất phát: 98/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+[drive_phase] Điểm chạy lao: 100/100 (PRIMARY fail: 0, SECONDARY fail: 0)  [chỉ tham khảo — không tính vào điểm tổng]
+
+Cảnh báo chất lượng dữ liệu: low_fps, insufficient_data, wrist_low_confidence, knee_back_low_confidence
+
+============================================================
+[vao_cho]
+Điểm vào chỗ: 67/100 (PRIMARY fail: 1, SECONDARY fail: 0)
+
+Phân loại lỗi:
+  - Lỗi đo lường (pose/camera): 1
+  - Thiếu dữ liệu để chấm: 2
+
+── PRIMARY (ưu tiên sửa) ──
+✗ [Lỗi đo lường (pose/camera)/high] Góc gối chân sau: Đo được 90.4°, cao hơn mức tham chiếu (50.0°) khoảng 40.4°. Gối chân sau mở quá (>65°); hạ gối sau xuống gần mặt đất hơn.
+
+── SECONDARY ──
+⚠ [Thiếu dữ liệu để chấm/high] Độ rộng hai tay / vai: Không đủ dữ liệu để chấm chỉ số này.
+⚠ [Thiếu dữ liệu để chấm/high] Góc khuỷu tay phải: Không đủ dữ liệu để chấm chỉ số này.
+
+✓ 3 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+  - insufficient_data
+  - wrist_low_confidence
+  - knee_back_low_confidence
+
+(Chưa có khoảng chuẩn cho: Góc thân - đùi trước)
+============================================================
+[static]
+Điểm tư thế tĩnh: 41/100 (PRIMARY fail: 2, SECONDARY fail: 0)
+
+Phân loại lỗi:
+  - Lỗi đo lường (pose/camera): 2
+
+── PRIMARY (ưu tiên sửa) ──
+✗ [Lỗi đo lường (pose/camera)/high] Độ cao hông so với vai: Đo được -0.0ratio, thấp hơn mức tham chiếu (0.4ratio) khoảng 0.4ratio. Hông chưa cao hơn vai đủ (chuẩn khoảng 13–20cm); nâng hông lên.
+✗ [Lỗi đo lường (pose/camera)/high] Góc gối chân trước: Đo được 78.9°, thấp hơn mức tham chiếu (117.5°) khoảng 38.6°. Góc gối trước gập quá sâu (<110°); nâng hông/thân lên nhẹ.
+
+✓ 3 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+  - insufficient_data
+  - wrist_low_confidence
+  - knee_back_low_confidence
+
+(Chưa có khoảng chuẩn cho: Vai nhô về trước, Góc thân - đùi trước)
+============================================================
+[sprint_start]
+Điểm bộc phát xuất phát: 98/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+
+Phân loại lỗi:
+
+✓ 3 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+  - insufficient_data
+  - wrist_low_confidence
+  - knee_back_low_confidence
+
+(Chưa có khoảng chuẩn cho: Chân trước duỗi gần hoàn toàn, Chân sau rời bàn đạp trước, Tay đánh đối diện chân sau, Thời điểm bước chân đầu)
+============================================================
+[drive_phase]
+Điểm chạy lao: 100/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+
+Phân loại lỗi:
+  - Thiếu dữ liệu để chấm: 1
+
+── SECONDARY ──
+⚠ [Thiếu dữ liệu để chấm/high] Xu hướng tần số bước: Không đủ dữ liệu để chấm chỉ số này.
+
+✓ 3 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+  - insufficient_data
+  - wrist_low_confidence
+  - knee_back_low_confidence
+
+[app_demo] Đã ghi JSON report tại: C:\Users\FPTSHOP\Desktop\KLTN_AI_COACH\reports\app_demo_11HV_20261205_013955_034232\V008.json
+
+===== V009 | TRAINE09.MOV | right =====
+[tracker] ByteTracker mất track_id=1 liên tiếp 5 frame. Pose có thể nhảy sang người khác nếu heuristic chọn sai.
+[RTMPoseONNXModel] YOLO đã chuyển sang cuda:0
+======================================================================
+KẾT QUẢ CHẤM XUẤT PHÁT THẤP - ĐẠP LAO
+======================================================================
+Điểm tổng: 87/100  (độ tin cậy: medium, 3/4 phase)
+Nguồn phases: auto_reviewed:C:\Users\FPTSHOP\Desktop\KLTN_AI_COACH\reports\app_demo_11HV_20261205_013955_034232\V009.phases.json
+Cần duyệt: False
+
+[vao_cho] Điểm vào chỗ: 67/100 (PRIMARY fail: 1, SECONDARY fail: 1)
+[static] Điểm tư thế tĩnh: 93/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+[sprint_start] Điểm bộc phát xuất phát: 100/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+[drive_phase] Bỏ qua — Không đủ bước để chấm trend (1 bước)
+
+Cảnh báo chất lượng dữ liệu: low_fps
+
+============================================================
+[vao_cho]
+Điểm vào chỗ: 67/100 (PRIMARY fail: 1, SECONDARY fail: 1)
+
+Phân loại lỗi:
+  - Lỗi kỹ thuật: 1
+  - Lỗi đo lường (pose/camera): 1
+
+── PRIMARY (ưu tiên sửa) ──
+✗ [Lỗi kỹ thuật/medium] Góc gối chân sau: Đo được 84.4°, cao hơn mức tham chiếu (50.0°) khoảng 34.4°. Gối chân sau mở quá (>65°); hạ gối sau xuống gần mặt đất hơn.
+
+── SECONDARY ──
+✗ [Lỗi đo lường (pose/camera)/low] Độ rộng hai tay / vai: Đo được 0.3ratio, thấp hơn mức tham chiếu (0.8ratio) khoảng 0.5ratio. Hai tay chống hẹp hơn vai; nới rộng hai tay về ngang vai.
+
+✓ 4 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+
+(Chưa có khoảng chuẩn cho: Góc thân - đùi trước)
+============================================================
+[static]
+Điểm tư thế tĩnh: 93/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+
+Phân loại lỗi:
+  - Thiếu dữ liệu để chấm: 1
+
+── SECONDARY ──
+⚠ [Thiếu dữ liệu để chấm/high] Góc khuỷu tay phải: Không đủ dữ liệu để chấm chỉ số này.
+
+✓ 4 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+
+(Chưa có khoảng chuẩn cho: Vai nhô về trước, Góc thân - đùi trước)
+============================================================
+[sprint_start]
+Điểm bộc phát xuất phát: 100/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+
+Phân loại lỗi:
+
+✓ 3 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+
+(Chưa có khoảng chuẩn cho: Chân trước duỗi gần hoàn toàn, Chân sau rời bàn đạp trước, Tay đánh đối diện chân sau, Thời điểm bước chân đầu)
+[app_demo] Đã ghi JSON report tại: C:\Users\FPTSHOP\Desktop\KLTN_AI_COACH\reports\app_demo_11HV_20261205_013955_034232\V009.json
+
+===== V010 | TRAINE010.MOV | left =====
+[tracker] ByteTracker mất track_id=1 liên tiếp 5 frame. Pose có thể nhảy sang người khác nếu heuristic chọn sai.
+[tracker] ByteTracker mất track_id=7 liên tiếp 5 frame. Pose có thể nhảy sang người khác nếu heuristic chọn sai.
+[RTMPoseONNXModel] YOLO đã chuyển sang cuda:0
+======================================================================
+KẾT QUẢ CHẤM XUẤT PHÁT THẤP - ĐẠP LAO
+======================================================================
+Điểm tổng: 82/100  (độ tin cậy: medium, 3/4 phase)
+Nguồn phases: auto_reviewed:C:\Users\FPTSHOP\Desktop\KLTN_AI_COACH\reports\app_demo_11HV_20261205_013955_034232\V010.phases.json
+Cần duyệt: False
+
+[vao_cho] Điểm vào chỗ: 85/100 (PRIMARY fail: 1, SECONDARY fail: 0)
+[static] Điểm tư thế tĩnh: 66/100 (PRIMARY fail: 1, SECONDARY fail: 0)
+[sprint_start] Điểm bộc phát xuất phát: 100/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+[drive_phase] Điểm chạy lao: 100/100 (PRIMARY fail: 0, SECONDARY fail: 0)  [chỉ tham khảo — không tính vào điểm tổng]
+
+Cảnh báo chất lượng dữ liệu: low_fps, insufficient_data
+
+============================================================
+[vao_cho]
+Điểm vào chỗ: 85/100 (PRIMARY fail: 1, SECONDARY fail: 0)
+
+Phân loại lỗi:
+  - Lỗi đo lường (pose/camera): 1
+
+── PRIMARY (ưu tiên sửa) ──
+✗ [Lỗi đo lường (pose/camera)/high] Góc gối chân sau: Đo được 77.2°, cao hơn mức tham chiếu (50.0°) khoảng 27.2°. Gối chân sau mở quá (>65°); hạ gối sau xuống gần mặt đất hơn.
+
+✓ 5 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+  - insufficient_data
+
+(Chưa có khoảng chuẩn cho: Góc thân - đùi trước)
+============================================================
+[static]
+Điểm tư thế tĩnh: 66/100 (PRIMARY fail: 1, SECONDARY fail: 0)
+
+Phân loại lỗi:
+  - Lỗi đo lường (pose/camera): 1
+
+── PRIMARY (ưu tiên sửa) ──
+✗ [Lỗi đo lường (pose/camera)/high] Góc gối chân sau: Đo được 173.0°, cao hơn mức tham chiếu (120.0°) khoảng 53.0°. Góc gối sau duỗi quá (>130°); kiểm tra khoảng cách chân sau.
+
+✓ 4 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+  - insufficient_data
+
+(Chưa có khoảng chuẩn cho: Vai nhô về trước, Góc thân - đùi trước)
+============================================================
+[sprint_start]
+Điểm bộc phát xuất phát: 100/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+
+Phân loại lỗi:
+
+✓ 3 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+  - insufficient_data
+
+(Chưa có khoảng chuẩn cho: Chân trước duỗi gần hoàn toàn, Chân sau rời bàn đạp trước, Tay đánh đối diện chân sau, Thời điểm bước chân đầu)
+============================================================
+[drive_phase]
+Điểm chạy lao: 100/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+
+Phân loại lỗi:
+  - Thiếu dữ liệu để chấm: 3
+
+── SECONDARY ──
+⚠ [Thiếu dữ liệu để chấm/high] Xu hướng độ dài bước: Không đủ dữ liệu để chấm chỉ số này.
+⚠ [Thiếu dữ liệu để chấm/high] Xu hướng tần số bước: Không đủ dữ liệu để chấm chỉ số này.
+⚠ [Thiếu dữ liệu để chấm/high] Độ hội tụ vị trí tiếp đất: Không đủ dữ liệu để chấm chỉ số này.
+
+✓ 1 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+  - insufficient_data
+
+[app_demo] Đã ghi JSON report tại: C:\Users\FPTSHOP\Desktop\KLTN_AI_COACH\reports\app_demo_11HV_20261205_013955_034232\V010.json
+
+===== V011 | TRAINE012.MOV | left =====
+[RTMPoseONNXModel] YOLO đã chuyển sang cuda:0
+======================================================================
+KẾT QUẢ CHẤM XUẤT PHÁT THẤP - ĐẠP LAO
+======================================================================
+Điểm tổng: 71/100  (độ tin cậy: medium, 3/4 phase)
+Nguồn phases: auto_reviewed:C:\Users\FPTSHOP\Desktop\KLTN_AI_COACH\reports\app_demo_11HV_20261205_013955_034232\V011.phases.json
+Cần duyệt: False
+
+[vao_cho] Điểm vào chỗ: 70/100 (PRIMARY fail: 1, SECONDARY fail: 0)
+[static] Điểm tư thế tĩnh: 56/100 (PRIMARY fail: 2, SECONDARY fail: 0)
+[sprint_start] Điểm bộc phát xuất phát: 91/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+[drive_phase] Điểm chạy lao: 100/100 (PRIMARY fail: 0, SECONDARY fail: 0)  [chỉ tham khảo — không tính vào điểm tổng]
+
+Cảnh báo chất lượng dữ liệu: low_fps
+
+============================================================
+[vao_cho]
+Điểm vào chỗ: 70/100 (PRIMARY fail: 1, SECONDARY fail: 0)
+
+Phân loại lỗi:
+  - Lỗi kỹ thuật: 1
+  - Thiếu dữ liệu để chấm: 2
+
+── PRIMARY (ưu tiên sửa) ──
+✗ [Lỗi kỹ thuật/medium] Góc gối chân sau: Đo được 82.7°, cao hơn mức tham chiếu (50.0°) khoảng 32.7°. Gối chân sau mở quá (>65°); hạ gối sau xuống gần mặt đất hơn.
+
+── SECONDARY ──
+⚠ [Thiếu dữ liệu để chấm/high] Độ rộng hai tay / vai: Không đủ dữ liệu để chấm chỉ số này.
+⚠ [Thiếu dữ liệu để chấm/high] Góc khuỷu tay phải: Không đủ dữ liệu để chấm chỉ số này.
+
+✓ 3 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+
+(Chưa có khoảng chuẩn cho: Góc thân - đùi trước)
+============================================================
+[static]
+Điểm tư thế tĩnh: 56/100 (PRIMARY fail: 2, SECONDARY fail: 0)
+
+Phân loại lỗi:
+  - Lỗi kỹ thuật: 1
+  - Lỗi đo lường (pose/camera): 1
+  - Thiếu dữ liệu để chấm: 1
+
+── PRIMARY (ưu tiên sửa) ──
+✗ [Lỗi kỹ thuật/medium] Góc gối chân sau: Đo được 171.6°, cao hơn mức tham chiếu (120.0°) khoảng 51.6°. Góc gối sau duỗi quá (>130°); kiểm tra khoảng cách chân sau.
+✗ [Lỗi đo lường (pose/camera)/low] Độ cao hông so với vai: Đo được 0.2ratio, thấp hơn mức tham chiếu (0.4ratio) khoảng 0.2ratio. Hông chưa cao hơn vai đủ (chuẩn khoảng 13–20cm); nâng hông lên.
+
+── SECONDARY ──
+⚠ [Thiếu dữ liệu để chấm/high] Góc khuỷu tay phải: Không đủ dữ liệu để chấm chỉ số này.
+
+✓ 2 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+
+(Chưa có khoảng chuẩn cho: Vai nhô về trước, Góc thân - đùi trước)
+============================================================
+[sprint_start]
+Điểm bộc phát xuất phát: 91/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+
+Phân loại lỗi:
+
+✓ 3 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+
+(Chưa có khoảng chuẩn cho: Chân trước duỗi gần hoàn toàn, Chân sau rời bàn đạp trước, Tay đánh đối diện chân sau, Thời điểm bước chân đầu)
+============================================================
+[drive_phase]
+Điểm chạy lao: 100/100 (PRIMARY fail: 0, SECONDARY fail: 0)
+
+Phân loại lỗi:
+  - Thiếu dữ liệu để chấm: 1
+
+── SECONDARY ──
+⚠ [Thiếu dữ liệu để chấm/high] Xu hướng tần số bước: Không đủ dữ liệu để chấm chỉ số này.
+
+✓ 3 chỉ số đạt yêu cầu.
+
+Cảnh báo chất lượng dữ liệu:
+  - low_fps
+
+[app_demo] Đã ghi JSON report tại: C:\Users\FPTSHOP\Desktop\KLTN_AI_COACH\reports\app_demo_11HV_20261205_013955_034232\V011.json

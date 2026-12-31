@@ -1,0 +1,27 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# Local video data and generated analysis outputs; keep folder guidance files
+/Input/*
+!/Input/README.md
+/Output/*
+!/Output/README.md
+
+# Local database files and backups
+/app_data/*.db
+/app_data/*.db-*
+/app_data/*.bak
+
+# Local secrets and machine-specific state
+.env
+.env.*
+!.env.example
+/.streamlit/secrets.toml
+/.vscode/
